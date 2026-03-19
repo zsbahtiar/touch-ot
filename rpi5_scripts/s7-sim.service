@@ -1,0 +1,13 @@
+[Unit]
+Description=Siemens S7 Simulator
+After=network.target
+
+[Service]
+Type=simple
+User=root
+ExecStart=/home/zsbahtiar/ot-sim/bin/python /home/zsbahtiar/ot-sim/scripts/s7_server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
